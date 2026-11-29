@@ -284,6 +284,19 @@
           "endDate": "2026-11-28"
         }
       ]
+    },
+    {
+      "id": "medialog:season:1609",
+      "title": "Heweliusz",
+      "kind": "watching",
+      "mediaType": "series",
+      "coverUrl": "data/medialog-covers/d8819be08903df43a378039993f7a028.jpg",
+      "periods": [
+        {
+          "startDate": "2026-11-29",
+          "endDate": "2026-11-30"
+        }
+      ]
     }
   ]
 }
