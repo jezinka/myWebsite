@@ -98,6 +98,10 @@
         {
           "startDate": "2026-11-22",
           "endDate": "2026-11-22"
+        },
+        {
+          "startDate": "2026-11-27",
+          "endDate": "2026-11-27"
         }
       ]
     },
@@ -265,6 +269,19 @@
         {
           "startDate": "2026-11-27",
           "endDate": "2026-11-27"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:2844",
+      "title": "Usłyszcie mój krzyk",
+      "kind": "watching",
+      "mediaType": "movie",
+      "coverUrl": "data/medialog-covers/3ce44a8e60357422677eae2f4cf628c6.jpg",
+      "periods": [
+        {
+          "startDate": "2026-11-28",
+          "endDate": "2026-11-28"
         }
       ]
     }
