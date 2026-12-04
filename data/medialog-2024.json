@@ -31,6 +31,19 @@
       ]
     },
     {
+      "id": "medialog:season:2864",
+      "title": "Krew na szlaku #1",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/58cd51ad2658c3617b04e624d1a5e25e.jpg",
+      "periods": [
+        {
+          "startDate": "2024-01-03",
+          "endDate": "2024-01-03"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:149",
       "title": "O zmierzchu. Jak przestać bać się życia i przeżyć je po swojemu",
       "kind": "reading",
@@ -81,6 +94,19 @@
         {
           "startDate": "2024-01-14",
           "endDate": "2024-01-23"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:2865",
+      "title": "Krew na szlaku #1",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/fca7058e3231dbc3df4c532379d9be77.jpg",
+      "periods": [
+        {
+          "startDate": "2024-01-17",
+          "endDate": "2024-01-17"
         }
       ]
     },
