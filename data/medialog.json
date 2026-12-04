@@ -15,6 +15,19 @@
           "endDate": "2026-12-04"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2895",
+      "title": "Bal absolwentów",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/61022e9567efe3c21eac642c57417208.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-04"
+        }
+      ]
     }
   ]
 }
