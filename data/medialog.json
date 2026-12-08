@@ -28,6 +28,19 @@
           "endDate": "2026-12-04"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2898",
+      "title": "NAZA",
+      "kind": "watching",
+      "mediaType": "movie",
+      "coverUrl": "data/medialog-covers/3cb8bc2994db14dab923dc9dc1b9c1c1.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-08",
+          "endDate": "2026-12-08"
+        }
+      ]
     }
   ]
 }
