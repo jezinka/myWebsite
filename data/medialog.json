@@ -4,6 +4,20 @@
   "month": "2026-12",
   "items": [
     {
+      "id": "medialog:season:2843",
+      "title": "Z Archiwum X",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 5,
+      "coverUrl": "data/medialog-covers/660d0875136c6a4048dca6f2cc678c37.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-01",
+          "endDate": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:1609",
       "title": "Heweliusz",
       "kind": "watching",
@@ -26,6 +40,20 @@
         {
           "startDate": "2026-12-01",
           "endDate": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:2899",
+      "title": "Neagley",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 1,
+      "coverUrl": "data/medialog-covers/70ea34d2764702cb9e8469deac9676be.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-06",
+          "endDate": "2026-12-13"
         }
       ]
     },

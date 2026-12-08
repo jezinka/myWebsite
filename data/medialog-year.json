@@ -2612,7 +2612,7 @@
       "periods": [
         {
           "startDate": "2026-11-27",
-          "endDate": "2026-11-27"
+          "endDate": "2026-12-16"
         }
       ]
     },
@@ -2666,6 +2666,20 @@
         {
           "startDate": "2026-12-01",
           "endDate": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:2899",
+      "title": "Neagley",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 1,
+      "coverUrl": "data/medialog-covers/70ea34d2764702cb9e8469deac9676be.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-06",
+          "endDate": "2026-12-13"
         }
       ]
     },
