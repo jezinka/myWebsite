@@ -58,6 +58,19 @@
       ]
     },
     {
+      "id": "medialog:season:2900",
+      "title": "W zwykłym świetle. Opowieść poświąteczna",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/b1dab48570ffa86b271ccdfaf28fdfca.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-08"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:2898",
       "title": "NAZA",
       "kind": "watching",
