@@ -2,5 +2,33 @@
   "schemaVersion": 1,
   "source": "sport",
   "month": "2026-12",
-  "items": []
+  "items": [
+    {
+      "id": "sport:activity:fit_1796227302000",
+      "title": "Joga",
+      "kind": "sport",
+      "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 53,
+      "periods": [
+        {
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "sport:activity:manual_1796819497044_n0oip",
+      "title": "Rower",
+      "kind": "sport",
+      "icon": "/icons/icons8-cycling-100.png",
+      "durationMinutes": 15,
+      "distanceKm": 4.2,
+      "periods": [
+        {
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-07"
+        }
+      ]
+    }
+  ]
 }

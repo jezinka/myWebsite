@@ -1269,7 +1269,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 2,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-09-24",
@@ -1322,7 +1322,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 2,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-10-01",
@@ -1336,7 +1336,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 4,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-10-05",
@@ -1376,7 +1376,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 4,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-10-12",
@@ -1416,7 +1416,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 4,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-10-19",
@@ -1469,7 +1469,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 4,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-10-26",
@@ -1525,7 +1525,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 4,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-11-02",
@@ -1552,7 +1552,7 @@
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
       "durationMinutes": 15,
-      "distanceKm": 4,
+      "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-11-09",
@@ -1592,11 +1592,67 @@
       "title": "Rower",
       "kind": "sport",
       "icon": "/icons/icons8-cycling-100.png",
+      "durationMinutes": 15,
       "distanceKm": 4.2,
       "periods": [
         {
           "startDate": "2026-11-16",
           "endDate": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "id": "sport:activity:manual_1796819508529_nmta5",
+      "title": "Rower",
+      "kind": "sport",
+      "icon": "/icons/icons8-cycling-100.png",
+      "durationMinutes": 15,
+      "distanceKm": 4.2,
+      "periods": [
+        {
+          "startDate": "2026-11-23",
+          "endDate": "2026-11-23"
+        }
+      ]
+    },
+    {
+      "id": "sport:activity:manual_1796819516656_f3nhc",
+      "title": "Rower",
+      "kind": "sport",
+      "icon": "/icons/icons8-cycling-100.png",
+      "durationMinutes": 15,
+      "distanceKm": 4.2,
+      "periods": [
+        {
+          "startDate": "2026-11-30",
+          "endDate": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "sport:activity:fit_1796227302000",
+      "title": "Joga",
+      "kind": "sport",
+      "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 53,
+      "periods": [
+        {
+          "startDate": "2026-12-02",
+          "endDate": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "sport:activity:manual_1796819497044_n0oip",
+      "title": "Rower",
+      "kind": "sport",
+      "icon": "/icons/icons8-cycling-100.png",
+      "durationMinutes": 15,
+      "distanceKm": 4.2,
+      "periods": [
+        {
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-07"
         }
       ]
     }
