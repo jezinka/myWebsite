@@ -71,6 +71,24 @@
       ]
     },
     {
+      "id": "medialog:season:2845",
+      "title": "Łasuch",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 2,
+      "coverUrl": "data/medialog-covers/0fd31196ce0d281ffce7d57d7c7b92fc.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-07",
+          "endDate": "2026-12-07"
+        },
+        {
+          "startDate": "2026-12-10",
+          "endDate": "2026-12-10"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:2898",
       "title": "NAZA",
       "kind": "watching",
