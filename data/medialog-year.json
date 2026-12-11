@@ -2716,6 +2716,19 @@
           "endDate": "2026-12-08"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2902",
+      "title": "Goonies",
+      "kind": "watching",
+      "mediaType": "movie",
+      "coverUrl": "https://image.tmdb.org/t/p/w342/eBU7gCjTCj9n2LTxvCSIXXOvHkD.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-12"
+        }
+      ]
     }
   ]
 }
