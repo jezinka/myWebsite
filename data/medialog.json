@@ -130,6 +130,19 @@
           "endDate": "2026-12-12"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2904",
+      "title": "Kształt twojego głosu #1",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/dc3006f746ea39d479d15abb0984fcca.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-12",
+          "endDate": "2026-12-12"
+        }
+      ]
     }
   ]
 }
