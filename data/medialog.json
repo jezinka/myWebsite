@@ -102,6 +102,23 @@
       ]
     },
     {
+      "id": "medialog:season:2903",
+      "title": "Projekt Feniks. Powieść o IT, modelu DevOps i o tym, jak pomóc firmie w odniesieniu sukcesu",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/964dd938411ca84c36bb22f70e1fea53.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-08",
+          "endDate": "2026-12-09"
+        },
+        {
+          "startDate": "2026-12-11",
+          "endDate": "2026-12-11"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:2902",
       "title": "Goonies",
       "kind": "watching",
