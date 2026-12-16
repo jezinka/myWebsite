@@ -2780,6 +2780,20 @@
           "endDate": "2026-12-15"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2798",
+      "title": "Tulsa King",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 4,
+      "coverUrl": "https://image.tmdb.org/t/p/w185/2CU1r47tdxAl4yXiDxPsktrbhoe.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-15",
+          "endDate": "2026-12-20"
+        }
+      ]
     }
   ]
 }
