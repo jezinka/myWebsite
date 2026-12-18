@@ -189,6 +189,19 @@
       ]
     },
     {
+      "id": "medialog:season:2913",
+      "title": "Świat Rocannona",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/35dbf606fd7458677a15c143af8877f0.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-19"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:2907",
       "title": "Kształt twojego głosu",
       "kind": "reading",
