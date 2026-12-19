@@ -1668,6 +1668,19 @@
           "endDate": "2026-12-09"
         }
       ]
+    },
+    {
+      "id": "sport:activity:fit_1797436936000",
+      "title": "Joga",
+      "kind": "sport",
+      "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 53,
+      "periods": [
+        {
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-16"
+        }
+      ]
     }
   ]
 }
