@@ -2813,6 +2813,19 @@
       ]
     },
     {
+      "id": "medialog:season:2907",
+      "title": "Kształt twojego głosu",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/ade2241224052df94392a638aef5378f.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:2913",
       "title": "Świat Rocannona",
       "kind": "reading",
@@ -2822,19 +2835,6 @@
         {
           "startDate": "2026-12-16",
           "endDate": "2026-12-19"
-        }
-      ]
-    },
-    {
-      "id": "medialog:season:2907",
-      "title": "Kształt twojego głosu",
-      "kind": "reading",
-      "mediaType": "comic",
-      "coverUrl": "data/medialog-covers/ade2241224052df94392a638aef5378f.jpg",
-      "periods": [
-        {
-          "startDate": "2026-12-17",
-          "endDate": "2026-12-17"
         }
       ]
     }
