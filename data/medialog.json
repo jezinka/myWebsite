@@ -213,6 +213,20 @@
           "endDate": "2026-12-17"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2730",
+      "title": "George and Mandy first marriage",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 3,
+      "coverUrl": "data/medialog-covers/de3c194323d0822fbc8729f634c727de.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-19",
+          "endDate": "2026-12-19"
+        }
+      ]
     }
   ]
 }
