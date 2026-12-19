@@ -215,6 +215,20 @@
       ]
     },
     {
+      "id": "medialog:season:2901",
+      "title": "Łasuch",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 3,
+      "coverUrl": "data/medialog-covers/9144f7444ce085c96a52c040731e452a.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-16",
+          "endDate": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:2730",
       "title": "George and Mandy first marriage",
       "kind": "watching",
