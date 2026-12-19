@@ -34,7 +34,7 @@
       "id": "medialog:season:2864",
       "title": "Krew na szlaku #1",
       "kind": "reading",
-      "mediaType": "book",
+      "mediaType": "comic",
       "coverUrl": "data/medialog-covers/58cd51ad2658c3617b04e624d1a5e25e.jpg",
       "periods": [
         {
@@ -101,7 +101,7 @@
       "id": "medialog:season:2865",
       "title": "Krew na szlaku #1",
       "kind": "reading",
-      "mediaType": "book",
+      "mediaType": "comic",
       "coverUrl": "data/medialog-covers/fca7058e3231dbc3df4c532379d9be77.jpg",
       "periods": [
         {
@@ -916,94 +916,19 @@
         {
           "startDate": "2024-08-02",
           "endDate": "2024-08-04"
-        },
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1189",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/6be06dab042a90cccfe8d0c4c06e53ba.jpg",
+      "periods": [
         {
           "startDate": "2024-08-05",
           "endDate": "2024-08-07"
-        },
-        {
-          "startDate": "2024-08-17",
-          "endDate": "2024-08-19"
-        },
-        {
-          "startDate": "2024-08-20",
-          "endDate": "2024-08-22"
-        },
-        {
-          "startDate": "2024-08-21",
-          "endDate": "2024-08-31"
-        },
-        {
-          "startDate": "2024-08-23",
-          "endDate": "2024-08-25"
-        },
-        {
-          "startDate": "2024-08-26",
-          "endDate": "2024-08-28"
-        },
-        {
-          "startDate": "2024-09-14",
-          "endDate": "2024-09-16"
-        },
-        {
-          "startDate": "2024-09-17",
-          "endDate": "2024-09-19"
-        },
-        {
-          "startDate": "2024-09-20",
-          "endDate": "2024-09-22"
-        },
-        {
-          "startDate": "2024-09-23",
-          "endDate": "2024-09-25"
-        },
-        {
-          "startDate": "2024-10-12",
-          "endDate": "2024-10-14"
-        },
-        {
-          "startDate": "2024-10-15",
-          "endDate": "2024-10-17"
-        },
-        {
-          "startDate": "2024-10-18",
-          "endDate": "2024-10-20"
-        },
-        {
-          "startDate": "2024-11-16",
-          "endDate": "2024-11-18"
-        },
-        {
-          "startDate": "2024-11-19",
-          "endDate": "2024-11-21"
-        },
-        {
-          "startDate": "2024-11-22",
-          "endDate": "2024-11-24"
-        },
-        {
-          "startDate": "2024-11-25",
-          "endDate": "2024-11-27"
-        },
-        {
-          "startDate": "2024-12-07",
-          "endDate": "2024-12-09"
-        },
-        {
-          "startDate": "2024-12-10",
-          "endDate": "2024-12-12"
-        },
-        {
-          "startDate": "2024-12-13",
-          "endDate": "2024-12-15"
-        },
-        {
-          "startDate": "2024-12-16",
-          "endDate": "2024-12-18"
-        },
-        {
-          "startDate": "2024-12-19",
-          "endDate": "2024-12-21"
         }
       ]
     },
@@ -1022,6 +947,58 @@
       ]
     },
     {
+      "id": "medialog:season:1188",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/e6bef985baaeb00ab75f083a22860117.jpg",
+      "periods": [
+        {
+          "startDate": "2024-08-17",
+          "endDate": "2024-08-19"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1187",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/85bb1aee33d9fc12aa11408232e7cc60.jpg",
+      "periods": [
+        {
+          "startDate": "2024-08-20",
+          "endDate": "2024-08-22"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1186",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/af394c6bcf1874f67a8bdfe37d238794.jpg",
+      "periods": [
+        {
+          "startDate": "2024-08-21",
+          "endDate": "2024-08-31"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1185",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/90fe51ffdf2dbce9e6a9179779655b42.jpg",
+      "periods": [
+        {
+          "startDate": "2024-08-23",
+          "endDate": "2024-08-25"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:1725",
       "title": "Atak Tytanów",
       "kind": "watching",
@@ -1032,6 +1009,19 @@
         {
           "startDate": "2024-08-23",
           "endDate": "2024-09-01"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1200",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/b1dc0022ede2ee109089350605cc5d32.jpg",
+      "periods": [
+        {
+          "startDate": "2024-08-26",
+          "endDate": "2024-08-28"
         }
       ]
     },
@@ -1078,6 +1068,32 @@
       ]
     },
     {
+      "id": "medialog:season:1325",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/d710e08f6d14b0b3d2aac325a04ceb58.jpg",
+      "periods": [
+        {
+          "startDate": "2024-09-14",
+          "endDate": "2024-09-16"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1326",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/8e5fcb2ae500a16b3a826fb5475f00b1.jpg",
+      "periods": [
+        {
+          "startDate": "2024-09-17",
+          "endDate": "2024-09-19"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:336",
       "title": "Siódmy milion",
       "kind": "watching",
@@ -1087,6 +1103,19 @@
         {
           "startDate": "2024-09-19",
           "endDate": "2024-09-10"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1182",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/febe1e40bfa3a052be76ab37a99a59d6.jpg",
+      "periods": [
+        {
+          "startDate": "2024-09-20",
+          "endDate": "2024-09-22"
         }
       ]
     },
@@ -1101,6 +1130,19 @@
         {
           "startDate": "2024-09-21",
           "endDate": "2024-10-09"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1327",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/ef9c0cf9b111896af6529267c608520f.jpg",
+      "periods": [
+        {
+          "startDate": "2024-09-23",
+          "endDate": "2024-09-25"
         }
       ]
     },
@@ -1158,6 +1200,19 @@
       ]
     },
     {
+      "id": "medialog:season:1328",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/72599a4242b67c7b81aa41d4dceb1132.jpg",
+      "periods": [
+        {
+          "startDate": "2024-10-12",
+          "endDate": "2024-10-14"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:332",
       "title": "Bracia Po Latach",
       "kind": "watching",
@@ -1167,6 +1222,32 @@
         {
           "startDate": "2024-10-12",
           "endDate": "2024-10-12"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1329",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/12e2c39f251f7bf6dc04e7a6cbfc5d74.jpg",
+      "periods": [
+        {
+          "startDate": "2024-10-15",
+          "endDate": "2024-10-17"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1330",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/6bd73a307cada5e14e62fb54f1c28fda.jpg",
+      "periods": [
+        {
+          "startDate": "2024-10-18",
+          "endDate": "2024-10-20"
         }
       ]
     },
@@ -1254,6 +1335,19 @@
       ]
     },
     {
+      "id": "medialog:season:1331",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/abb07df567839a41cb7402dbe08e3373.jpg",
+      "periods": [
+        {
+          "startDate": "2024-11-16",
+          "endDate": "2024-11-18"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:141",
       "title": "Loteria",
       "kind": "reading",
@@ -1277,6 +1371,32 @@
         {
           "startDate": "2024-11-17",
           "endDate": "2024-11-17"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1332",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/8b6575935992d913b6b91994dfa11a1d.jpg",
+      "periods": [
+        {
+          "startDate": "2024-11-19",
+          "endDate": "2024-11-21"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1181",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/d958abafbffe1a62f3a8680699ef213d.jpg",
+      "periods": [
+        {
+          "startDate": "2024-11-22",
+          "endDate": "2024-11-24"
         }
       ]
     },
@@ -1308,6 +1428,19 @@
       ]
     },
     {
+      "id": "medialog:season:1180",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/5228614b65d0b5359c5565aa58a7c2db.jpg",
+      "periods": [
+        {
+          "startDate": "2024-11-25",
+          "endDate": "2024-11-27"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:284",
       "title": "Popioły",
       "kind": "reading",
@@ -1330,6 +1463,19 @@
         {
           "startDate": "2024-12-06",
           "endDate": "2024-12-06"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1333",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/2b5e08ed4a214e69b2d0a63740bda846.jpg",
+      "periods": [
+        {
+          "startDate": "2024-12-07",
+          "endDate": "2024-12-09"
         }
       ]
     },
@@ -1360,6 +1506,19 @@
       ]
     },
     {
+      "id": "medialog:season:1334",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/e899da83e2c638bafa88b5dd2f58f670.jpg",
+      "periods": [
+        {
+          "startDate": "2024-12-10",
+          "endDate": "2024-12-12"
+        }
+      ]
+    },
+    {
       "id": "medialog:season:1043",
       "title": "Tulsa King",
       "kind": "watching",
@@ -1370,6 +1529,45 @@
         {
           "startDate": "2024-12-10",
           "endDate": "2024-12-19"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1335",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/0d1f7957c48670935e0d2ac063f95d2a.jpg",
+      "periods": [
+        {
+          "startDate": "2024-12-13",
+          "endDate": "2024-12-15"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1336",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/8a8128d51a95ff172a5b02eca7ee0529.jpg",
+      "periods": [
+        {
+          "startDate": "2024-12-16",
+          "endDate": "2024-12-18"
+        }
+      ]
+    },
+    {
+      "id": "medialog:season:1179",
+      "title": "Atak Tytanów",
+      "kind": "reading",
+      "mediaType": "comic",
+      "coverUrl": "data/medialog-covers/60ab9c25d1bcf4c21bc19dfc99f094f3.jpg",
+      "periods": [
+        {
+          "startDate": "2024-12-19",
+          "endDate": "2024-12-21"
         }
       ]
     },
