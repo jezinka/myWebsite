@@ -2851,6 +2851,19 @@
           "endDate": "2026-12-16"
         }
       ]
+    },
+    {
+      "id": "medialog:season:3097",
+      "title": "Wydziedziczeni",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/77e19a95ace05262663cc2a4c9cbb517.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-19",
+          "endDate": "2026-12-21"
+        }
+      ]
     }
   ]
 }
