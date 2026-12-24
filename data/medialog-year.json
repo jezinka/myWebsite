@@ -2872,6 +2872,19 @@
           "endDate": "2026-12-22"
         }
       ]
+    },
+    {
+      "id": "medialog:season:2785",
+      "title": "Sieroty z Davenport",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/08a19718c7e9316655d10f84522cc7d5.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-23",
+          "endDate": "2026-12-24"
+        }
+      ]
     }
   ]
 }
