@@ -275,6 +275,19 @@
           "endDate": "2026-12-25"
         }
       ]
+    },
+    {
+      "id": "medialog:season:3098",
+      "title": "Moja mroczna Vanesso",
+      "kind": "reading",
+      "mediaType": "book",
+      "coverUrl": "data/medialog-covers/46c47590aaa51e34b11036d3902df429.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-26",
+          "endDate": "2026-12-26"
+        }
+      ]
     }
   ]
 }
