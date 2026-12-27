@@ -8,6 +8,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 27,
       "periods": [
         {
           "startDate": "2025-01-01",
@@ -32,6 +33,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 23,
       "periods": [
         {
           "startDate": "2025-01-04",
@@ -44,6 +46,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 18,
       "periods": [
         {
           "startDate": "2025-01-05",
@@ -80,6 +83,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 19,
       "periods": [
         {
           "startDate": "2025-01-07",
@@ -106,6 +110,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 17,
       "periods": [
         {
           "startDate": "2025-01-09",
@@ -118,6 +123,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 24,
       "periods": [
         {
           "startDate": "2025-01-10",
@@ -130,6 +136,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 10,
       "periods": [
         {
           "startDate": "2025-01-11",
@@ -142,6 +149,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 19,
       "periods": [
         {
           "startDate": "2025-01-12",
@@ -166,6 +174,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 22,
       "periods": [
         {
           "startDate": "2025-01-13",
@@ -178,6 +187,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 12,
       "periods": [
         {
           "startDate": "2025-01-14",
@@ -228,6 +238,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 20,
       "periods": [
         {
           "startDate": "2025-01-19",
@@ -252,6 +263,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 12,
       "periods": [
         {
           "startDate": "2025-01-25",
@@ -264,6 +276,7 @@
       "title": "Joga",
       "kind": "sport",
       "icon": "/icons/icons8-yoga-100.png",
+      "durationMinutes": 19,
       "periods": [
         {
           "startDate": "2025-01-26",
