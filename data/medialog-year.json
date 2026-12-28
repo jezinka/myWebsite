@@ -1672,7 +1672,8 @@
       "id": "medialog:season:2727",
       "title": "Zaplątani",
       "kind": "watching",
-      "mediaType": "movie",
+      "mediaType": "cartoon",
+      "seasonNumber": 1,
       "coverUrl": "https://image.tmdb.org/t/p/w342/jd2U3QMQUwLw47zmfreeRJRbbTy.jpg",
       "periods": [
         {
@@ -1862,7 +1863,7 @@
       "id": "medialog:season:2743",
       "title": "Madagaskar",
       "kind": "watching",
-      "mediaType": "movie",
+      "mediaType": "cartoon",
       "coverUrl": "https://image.tmdb.org/t/p/w342/tl6xuTAug5YCZwtfj37MYWYv7a5.jpg",
       "periods": [
         {
@@ -2034,7 +2035,7 @@
       "id": "medialog:season:2761",
       "title": "Vaiana: Skarb oceanu",
       "kind": "watching",
-      "mediaType": "movie",
+      "mediaType": "cartoon",
       "coverUrl": "https://image.tmdb.org/t/p/w342/hOhxt3MZyOOmWF8tHboG9XBQUyV.jpg",
       "periods": [
         {
@@ -2047,7 +2048,7 @@
       "id": "medialog:season:2762",
       "title": "Morska bestia",
       "kind": "watching",
-      "mediaType": "movie",
+      "mediaType": "cartoon",
       "coverUrl": "https://image.tmdb.org/t/p/w342/hHsiiJbZ4E8UbO5F2iBvXtCiFya.jpg",
       "periods": [
         {
