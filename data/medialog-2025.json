@@ -623,20 +623,6 @@
       ]
     },
     {
-      "id": "medialog:season:1284",
-      "title": "Czarne lustro",
-      "kind": "watching",
-      "mediaType": "series",
-      "seasonNumber": 1,
-      "coverUrl": "data/medialog-covers/42d4f607d36f8f082a636fbbfa80345e.jpg",
-      "periods": [
-        {
-          "startDate": "2025-04-14",
-          "endDate": "2025-04-15"
-        }
-      ]
-    },
-    {
       "id": "medialog:season:1550",
       "title": "Czarne lustro",
       "kind": "watching",
@@ -644,6 +630,10 @@
       "seasonNumber": 7,
       "coverUrl": "data/medialog-covers/ed26147eee83ea2e39e8d41d24ee1912.jpg",
       "periods": [
+        {
+          "startDate": "2025-04-14",
+          "endDate": "2025-04-15"
+        },
         {
           "startDate": "2025-04-17",
           "endDate": "2025-04-17"
