@@ -2925,6 +2925,20 @@
           "endDate": "2026-12-29"
         }
       ]
+    },
+    {
+      "id": "medialog:season:3803",
+      "title": "Wśród nocnej ciszy",
+      "kind": "watching",
+      "mediaType": "series",
+      "seasonNumber": 1,
+      "coverUrl": "data/medialog-covers/afc33ebe17733061f25db34d858b719c.jpg",
+      "periods": [
+        {
+          "startDate": "2026-12-30",
+          "endDate": "2026-12-30"
+        }
+      ]
     }
   ]
 }
